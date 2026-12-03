@@ -1,0 +1,6 @@
+*.vcd
+*.vvp
+xsim.dir/
+*.jou
+*.log
+*.wdb
