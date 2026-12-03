@@ -1,0 +1,40 @@
+17.50. Printing statistics.
+
+=== sha256_top ===
+
+   Number of wires:               2404
+   Number of wire bits:          17693
+   Number of public wires:         222
+   Number of public wire bits:   13270
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               5018
+     BUFG                            1
+     CARRY4                        122
+     FDRE                         1581
+     FDSE                          137
+     IBUF                          150
+     INV                            16
+     LUT1                          183
+     LUT2                          363
+     LUT3                           86
+     LUT4                           83
+     LUT5                         1224
+     LUT6                          529
+     MUXF7                         220
+     MUXF8                          62
+     OBUF                          261
+
+   Estimated number of LCs:       2019
+
+17.51. Executing CHECK pass (checking for obvious problems).
+Checking module sha256_top...
+Found and reported 0 problems.
+
+18. Printing statistics.
+
+=== sha256_top ===
+
+   Number of wires:               2404
+   Number of wire bits:          17693

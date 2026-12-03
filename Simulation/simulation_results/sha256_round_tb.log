@@ -1,0 +1,10 @@
+Round 0
+  A=5d6aebcd B=6a09e667 C=bb67ae85 D=3c6ef372
+  E=fa2a4622 F=510e527f G=9b05688c H=1f83d9ab
+  OK
+Round 1
+  A=5a6ad9ad B=5d6aebcd C=6a09e667 D=bb67ae85
+  E=78ce7989 F=fa2a4622 G=510e527f H=9b05688c
+  OK
+ROUND TEST PASSED
+Testbench/sha256_round_tb.v:41: $finish called at 2000 (1ps)

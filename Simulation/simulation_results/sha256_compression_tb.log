@@ -1,0 +1,14 @@
+Test 1: abc  (65 cycles)
+  A..H    = 506e3058d39a216504d24d6cb85e2ce95ef50f24fb121210948d25b6961f4894
+  H new   = ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad
+  OK
+Test 2: block 1 of 2  (65 cycles)
+  A..H    = 1bdc6f6f86126910f6f443f8bcfce92225d2430a2fc08f85acc75916962d8621
+  H new   = 85e655d6417a17953363376a624cde5c76e09589cac5f811cc4b32c1f20e533a
+  OK
+Test 2: block 2 of 2  (65 cycles)
+  A..H    = 9ea7148b908c2123b25cef29a9f181dd2c5c4ed09a3929562aa1bb1327ccb387
+  H new   = 248d6a61d20638b8e5c026930c3e6039a33ce45964ff2167f6ecedd419db06c1
+  OK
+COMPRESSION TEST PASSED
+Testbench/sha256_compression_tb.v:74: $finish called at 1990000 (1ps)

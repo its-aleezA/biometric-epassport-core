@@ -1,0 +1,15 @@
+=== Test 1: "abc" (expect 3 bytes, 24 bits) ===
+block_out    = 61626300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+block_bytes  = 3
+block_last   = 1
+msg_len_bits = 24
+error        = 0
+
+=== Test 2: "abcdefghijklmnopqrst" (expect 20 bytes, 160 bits) ===
+block_out    = 6162636465666768696a6b6c6d6e6f70717273740000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+block_bytes  = 20
+block_last   = 1
+msg_len_bits = 160
+error        = 0
+
+Testbench/sha256_input_buffer_tb.v:71: $finish called at 165000 (1ps)
