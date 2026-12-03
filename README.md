@@ -39,7 +39,7 @@ Design constraints:
 | `Documentation/` | SHA-256 architecture, module interfaces, verification results |
 | `Integration/` | Supervisory FSM, AXI4-Lite registers, top level, system testbench, Vitis driver. See [`Integration/README.md`](Integration/README.md) |
 
-Git branches: `main` (AES-128), `SHA256` (SHA-256 core), `Ibrahim-Integration` (integration).
+Git branches: `main` (complete project), `feature/Aes128` (AES-128 only), `feature/Integration` (integration work).
 
 ## Subsystems
 
